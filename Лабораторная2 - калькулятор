@@ -1,0 +1,6 @@
+num1 = float(input("Введите длину: "))
+num2 = float(input("Введите ширину: "))
+sum_result = num1 +num2
+print(f"Сумма: {num1} + {num2} = {sum_result}")
+sum_product = num1 * num2
+print(f"Произведение: {num1} * {num2} = {sum_product}"
